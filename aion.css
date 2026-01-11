@@ -1,0 +1,144 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: #fff;
+}
+
+/* ===== HEADER PRINCIPAL ===== */
+.site-header {
+    background: #1a1a1a;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #242424;
+}
+
+.site-header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d3a44a;
+    letter-spacing: 2px;
+}
+
+/* Menu principal */
+.menu-principal a {
+    margin: 0 15px;
+    color: #bfbfbf;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.menu-principal a:hover,
+.menu-principal a.active {
+    color: #d3a44a;
+}
+
+/* Login/Registro */
+.auth a {
+    color: #bfbfbf;
+    text-decoration: none;
+    margin: 0 6px;
+    transition: 0.3s;
+}
+
+.auth a:hover {
+    color: #d3a44a;
+}
+
+/* ===== SUBMENU ===== */
+.submenu {
+    background: #141414;
+    border-bottom: 2px solid #242424;
+    padding: 12px 0;
+    text-align: center;
+}
+
+.submenu a {
+    margin: 0 20px;
+    color: #bfbfbf;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.submenu a:hover,
+.submenu a.active {
+    color: #d3a44a;
+}
+
+/* ===== MAIN ===== */
+main {
+    padding: 40px 60px;
+    text-align: center;
+}
+
+main h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #d3a44a;
+}
+
+/* ===== GRID DE PRODUTOS ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #242424;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #d3a44a;
+}
+
+.card img {
+    width: 90px;
+    margin-bottom: 12px;
+}
+
+.card h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #bfbfbf;
+}
+
+.card span {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d3a44a;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 60px;
+    padding: 30px;
+    background: #1a1a1a;
+    border-top: 2px solid #242424;
+    text-align: center;
+    color: #bfbfbf;
+    font-size: 14px;
+}

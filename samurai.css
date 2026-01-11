@@ -1,0 +1,254 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: #fff;
+}
+
+/* ===== HEADER PRINCIPAL ===== */
+.site-header {
+    background: #1a1a1a;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #242424;
+}
+
+.site-header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d3a44a;
+    letter-spacing: 2px;
+}
+
+.menu-principal a {
+    margin: 0 15px;
+    color: #bfbfbf;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu-principal a:hover,
+.menu-principal a.active {
+    color: #d3a44a;
+}
+
+/* Login/Registro */
+.auth a {
+    color: #bfbfbf;
+    text-decoration: none;
+    margin: 0 6px;
+    transition: 0.3s;
+}
+
+.auth a:hover {
+    color: #d3a44a;
+}
+
+/* ===== SUBMENU ===== */
+.submenu {
+    background: #141414;
+    border-bottom: 2px solid #242424;
+    padding: 12px 0;
+    text-align: center;
+}
+
+.submenu a {
+    margin: 0 20px;
+    color: #bfbfbf;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.submenu a:hover,
+.submenu a.active {
+    color: #d3a44a;
+}
+
+/* ===== MAIN ===== */
+main {
+    padding: 40px 60px;
+    text-align: center;
+    padding-bottom: 80px;
+}
+
+main h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #d3a44a;
+}
+
+/* ===== GRID ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+
+/* ===== CARD ===== */
+.card {
+    background: #111;
+    padding: 25px;
+    border-radius: 14px;
+    text-align: center;
+    min-height: 190px;
+    position: relative;
+    overflow: hidden;
+    transition: .2s;
+    border: 1px solid #222;
+}
+
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #d3a44a;
+}
+
+.card img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+
+.card h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #bfbfbf;
+}
+
+.card span {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d3a44a;
+}
+
+/* ===== EFFECT: LENDÁRIO ===== */
+.card.legendary {
+    border: 1px solid #d4af37;
+    box-shadow: 0 0 18px #d4af37aa;
+    background: linear-gradient(145deg, #111 60%, rgba(255, 215, 0, 0.22));
+    transform: scale(1.02);
+}
+
+@keyframes legendaryGlow {
+    0% { box-shadow: 0 0 8px rgba(230, 195, 77, 0.4); }
+    100% { box-shadow: 0 0 22px rgba(230, 195, 77, 0.9); }
+}
+
+/* partículas douradas */
+.card.legendary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255,255,255,0.18) 0%, rgba(0,0,0,0) 70%);
+    animation: sparkle 6s infinite linear;
+    pointer-events: none;
+}
+
+@keyframes sparkle {
+    0% { opacity: 0.25; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(1.2); }
+    100% { opacity: 0.25; transform: scale(1); }
+}
+
+/* brilho lateral */
+.card.legendary::after {
+    content: "";
+    position: absolute;
+    width: 60px;
+    height: 150%;
+    top: -20%;
+    left: -60px;
+    background: linear-gradient(120deg, transparent, rgba(255,220,120,0.5), transparent);
+    transform: rotate(25deg);
+    animation: shine 4s infinite;   
+}
+
+@keyframes shine {
+    0% { left: -60px; }
+    100% { left: 120%; }
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 60px;
+    padding: 30px;
+    background: #1a1a1a;
+    border-top: 2px solid #242424;
+    text-align: center;
+    color: #bfbfbf;
+    font-size: 14px;
+}
+
+/* ===== HOVER PREMIUM COM ANIMAÇÃO ===== */
+
+/* Fundo dourado preenchendo */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(212, 164, 74, 0), rgba(212, 164, 74, 0));
+    transition: all .4s ease;
+    z-index: 0;
+}
+
+.card:hover::before {
+    background: linear-gradient(180deg, rgba(212, 164, 74, 0.20), rgba(212, 164, 74, 0.08));
+}
+
+/* Efeito de zoom suave */
+.card:hover img {
+    transform: scale(1.10);
+    transition: .4s;
+}
+
+/* Elevação + brilho leve */
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 0 22px rgba(212, 164, 74, 0.25);
+}
+
+/* ANIMAÇÃO DE BORDA VIVA */
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    transition: .4s ease;
+    z-index: 2;
+}
+
+.card:hover::after {
+    border-color: rgba(212, 164, 74, 0.55);
+    box-shadow: 0 0 14px rgba(212, 164, 74, 0.4);
+}
+
+/* Garante que o conteúdo fique acima das animações */
+.card * {
+    position: relative;
+    z-index: 3;
+}
+

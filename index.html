@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guii - O Retorno da Lenda</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300..800&family=Playfair+Display:wght@400..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<header id="inicio">
+    <img src="imagens/alphalogo-removebg-preview (2).png" alt="">
+
+    <nav>
+        <ul>
+            <li><a href="#inicio" data-i18n="nav_inicio">Início</a></li>
+            <li><a href="story.html" data-i18n="nav_features">Mercado</a></li>
+            <li><a href="#downloads" data-i18n="nav_downloads">Downloads</a></li>
+            <li><a href="#server-info" data-i18n="nav_info">Informações</a></li>
+            <li><a href="#contato" data-i18n="nav_contato">Contato</a></li>
+        </ul>
+    </nav>
+<div class="inicio">
+    <div class="botoes-login">
+        <button id="btnLogin" class="btn-login">Login</button>
+        <button id="btnRegistro" class="btn-login">Registro</button>
+    </div>
+</div>
+
+<!-- ================= MODAL LOGIN ================= -->
+<div id="modalLogin" class="modal">
+    <div class="modal-conteudo">
+        <span class="fecharLogin">&times;</span>
+
+        <h2>LOGIN</h2>
+        <form>
+
+            <!-- Usuário -->
+            <label for="loginUsuario">Usuário:</label>
+            <div class="campo-icon">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="loginUsuario" required>
+            </div>
+
+            <!-- Senha -->
+            <label for="loginSenha">Senha:</label>
+            <div class="campo-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="loginSenha" required>
+                <i class="fa-solid fa-eye" id="toggleLoginSenha"></i>
+            </div>
+
+            <!-- Link para registro -->
+            <p class="link-registro">
+                Não tem conta? <a id="abrirRegistro">Faça seu registro</a>
+            </p>
+
+            <button type="submit">Entrar</button>
+        </form>
+
+    </div>
+</div>
+
+<!-- ================= MODAL REGISTRO ================= -->
+<div id="modalRegistro" class="modal">
+    <div class="modal-conteudo">
+        <span class="fecharRegistro">&times;</span>
+
+        <h2>REGISTRO</h2>
+        <form>
+
+            <!-- Usuário -->
+            <label for="regUsuario">Usuário:</label>
+            <div class="campo-icon">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="regUsuario" required>
+            </div>
+
+            <!-- Senha -->
+            <label for="regSenha">Senha:</label>
+            <div class="campo-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="regSenha" required>
+                <i class="fa-solid fa-eye" id="toggleRegSenha"></i>
+            </div>
+
+            <!-- Confirmar senha -->
+            <label for="regSenha2">Confirme sua senha:</label>
+            <div class="campo-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="regSenha2" required>
+                <i class="fa-solid fa-eye" id="toggleRegSenha2"></i>
+            </div>
+
+            <button type="submit">Registrar</button>
+        </form>
+
+    </div>
+</div>
+
+    
+
+    <!-- Dropdown de idiomas -->
+    <div class="language-dropdown">
+        <button class="language-btn">
+            <img src="imagens/pais-reino-unido-bandeira-do-reino-unido-ilustracao-vetorial_601298-3543.avif" class="flag">
+            <span class="label" data-i18n="idioma_atual">English</span>
+            <span class="arrow">▼</span>
+        </button>
+
+        <div class="language-menu">
+            <div class="language-option" data-lang="en">
+                <img src="imagens/pais-reino-unido-bandeira-do-reino-unido-ilustracao-vetorial_601298-3543.avif" class="flag"> English
+            </div>
+            <div class="language-option" data-lang="pt">
+                <img src="imagens/Brasil.avif" class="flag"> Português
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero-banner">
+        <div class="hero-video-container">
+            <video autoplay loop muted playsinline>
+                <source src="imagens/videoplayback.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <h2 data-i18n="banner_titulo">Reviva a Época de Ouro do Lineage 2</h2>
+        <p data-i18n="banner_texto">Servidor Clássico de alta performance com a melhor jogabilidade e comunidade.</p>
+        <a href="#downloads" class="btn-cta" data-i18n="banner_cta">COMECE A JOGAR AGORA!</a>
+    </section>
+
+    <section class="server-status">
+        <div>
+            <h3 data-i18n="status_titulo">Status</h3>
+            <p data-i18n="status_texto">Online</p>
+        </div>
+
+        <div>
+            <h3 data-i18n="rates_titulo">Rates</h3>
+            <p data-i18n="rates_texto">XP x50 | SP x50 | Adena x20</p>
+        </div>
+
+        <div>
+            <h3 data-i18n="online_titulo">Online Agora</h3>
+            <p data-i18n="online_texto">+1500 Jogadores</p>
+        </div>
+    </section>
+
+    <section class="features-dection">
+        <h2 data-i18n="features_titulo">Por Que Escolher o L2 APLHA?</h2>
+
+        <div class="features-grid">
+
+            <article>
+                <h3 data-i18n="f1_titulo">🛡️ Sistema Anti-Bot</h3>
+                <p data-i18n="f1_texto">Nossa segurança é aprimorada para garantir um jogo justo a todos.</p>
+                <img class="feature-video" src="imagens/hacker-removebg-preview.png" alt="">
+            </article>
+
+            <article>
+                <h3 data-i18n="f2_titulo">📜 Arquivos Clássicos</h3>
+                <p data-i18n="f2_texto">Configuração e jogabilidade fiel à crônica C4, com correções e melhorias.</p>
+                <img class="feature-video" src="imagens/images-removebg-preview.png" alt="">
+            </article>
+
+            <article>
+                <h3 data-i18n="f3_titulo">⚔️ Eventos Diários</h3>
+                <p data-i18n="f3_texto">Participe de TvT, DM, e Bosses exclusivos com premiações valiosas.</p>
+                <img class="feature-video" src="imagens/png-transparent-shield-and-sword-knight-war-sword-thumbnail-removebg-preview.png" alt="">
+            </article>
+
+            <article>
+                <h3 data-i18n="f4_titulo">⚙️ Estabilidade 24/7</h3>
+                <p data-i18n="f4_texto">Servidor dedicado com proteção Anti-DDoS e zero lag para sua diversão.</p>
+                <img class="feature-video" src="imagens/engrenagens-removebg-preview.png" alt="">
+            </article>
+
+        </div>
+    </section>
+
+    <section id="server-info" class="server-details">
+        <h2 data-i18n="info_titulo">Atualizações</h2>
+
+        <ul>
+            <li><strong data-i18n="info_cronica">Crônica:</strong> C4 (Scions of Destiny)</li>
+            <li><strong data-i18n="info_enchant">Enchant:</strong> Seguro +3. Máximo +16.</li>
+            <li><strong data-i18n="info_buffs">Buffs:</strong> 2 Horas, 20 Slots.</li>
+            <li><strong data-i18n="info_subclass">Subclasses:</strong> Sem Quest.</li>
+        </ul>
+
+           <ul>
+            <li><strong data-i18n="info_cronica">Crônica:</strong> C4 (Scions of Destiny)</li>
+            <li><strong data-i18n="info_enchant">Enchant:</strong> Seguro +3. Máximo +16.</li>
+            <li><strong data-i18n="info_buffs">Buffs:</strong> 2 Horas, 20 Slots.</li>
+            <li><strong data-i18n="info_subclass">Subclasses:</strong> Sem Quest.</li>
+        </ul>
+
+           <ul>
+            <li><strong data-i18n="info_cronica">Crônica:</strong> C4 (Scions of Destiny)</li>
+            <li><strong data-i18n="info_enchant">Enchant:</strong> Seguro +3. Máximo +16.</li>
+            <li><strong data-i18n="info_buffs">Buffs:</strong> 2 Horas, 20 Slots.</li>
+            <li><strong data-i18n="info_subclass">Subclasses:</strong> Sem Quest.</li>
+        </ul>
+
+           <ul>
+            <li><strong data-i18n="info_cronica">Crônica:</strong> C4 (Scions of Destiny)</li>
+            <li><strong data-i18n="info_enchant">Enchant:</strong> Seguro +3. Máximo +16.</li>
+            <li><strong data-i18n="info_buffs">Buffs:</strong> 2 Horas, 20 Slots.</li>
+            <li><strong data-i18n="info_subclass">Subclasses:</strong> Sem Quest.</li>
+        </ul>
+
+        <a href="#" class="btn-full-info" data-i18n="info_btn">Leia as Regras Completas</a>
+    </section>
+
+    <section id="downloads" class="downloads-section">
+        <h2 data-i18n="downloads_titulo">Pronto para a Batalha?</h2>
+
+        <div class="download-steps">
+            <ol>
+                <li>
+                    <h3 data-i18n="passo1">Passo 1: Crie Sua Conta</h3>
+                    <a href="#" data-i18n="registrar_btn">REGISTRAR AGORA</a>
+                </li>
+
+                <li>
+                    <h3 data-i18n="passo2">Passo 2: Baixe o Cliente Completo</h3>
+                    <a href="#" data-i18n="download_cliente">DOWNLOAD CLIENTE C4</a>
+                </li>
+
+                <li>
+                    <h3 data-i18n="passo3">Passo 3: Instale o Patch Exclusivo</h3>
+                    <a href="#" data-i18n="download_patch">DOWNLOAD PATCH L2 FANTASY</a>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+</main>
+
+<footer id="contato">
+    <p data-i18n="footer_siga">Siga-nos nas redes sociais:</p>
+
+    <div class="social-links">
+        <a href="#"><i class="fa-brands fa-discord"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+    </div>
+
+    <p>&copy; 2025 L2 Fantasy. <span data-i18n="footer_direitos">Todos os Direitos Reservados.</span></p>
+    <p data-i18n="footer_marca">Lineage II é uma marca registrada da Guilherme.valle Corporation.</p>
+</footer>
+<script src="idiomas.Js"></script>
+<script src="home.js"></script>
+
+</body>
+</html>
